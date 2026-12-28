@@ -1,0 +1,7 @@
+city,province,hospital,emergency_visit_cad,regular_bed_per_day_cad,intensive_care_per_day_cad,ct_scan_cad,effective_date,source_url
+Surrey and most of B.C.,BC,Interior Health provincial visitor rates,1015,4690,13110,2215,2026-04-01,https://www.interiorhealth.ca/sites/default/files/PDFS/self-pay-lab-diagnostics-tests-fee-schedule.pdf
+Vancouver,BC,Vancouver General Hospital,1015,4690,18105,2215,2025-11-01,https://www.vch.ca/en/media/37306
+Toronto,ON,Scarborough Health Network,794,3058,7814,,not stated,https://www.shn.ca/patients-visitors/hospital-fees/
+Ottawa,ON,Queensway Carleton Hospital,1242,4005,15642,,2026-04-01,https://www.qch.on.ca/WithoutHealthInsuranceFees
+Halifax,NS,QE II Health Sciences Centre,1035,6426,33378,2739,2026,https://www.nshealth.ca/sites/default/files/documents/2393-2026.05.01.pdf
+Charlottetown,PE,Queen Elizabeth Hospital,1088,2814,7788,1826,2026-04-01,https://www.princeedwardisland.ca/en/information/health-pei/hospital-fees-for-international-patients-2026-2027

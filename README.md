@@ -1,6 +1,6 @@
 # Canadian money data
 
-Free data tables about income tax, RRSP and TFSA room, probate fees and B.C. taxes, put together by [Tushar Kataria](https://tusharkataria.com/), a licensed financial consultant in Surrey, British Columbia.
+Free data tables about income tax, RRSP and TFSA room, probate fees, B.C. taxes and hospital fees for visitors, put together by [Tushar Kataria](https://tusharkataria.com/), a licensed financial consultant in Surrey, British Columbia.
 
 ## Files
 
@@ -12,6 +12,7 @@ Free data tables about income tax, RRSP and TFSA room, probate fees and B.C. tax
 | `new-rrsp-tfsa-room-2027-by-income.csv` | New RRSP and TFSA room for 2027, by income |
 | `probate-fees-by-province-2026.csv` | Probate fees on a $500,000 and a $1,000,000 estate, for every province and territory |
 | `bc-tax-bracket-freeze-cost-2027-2030.csv` | Extra B.C. income tax from the bracket freeze, by income, 2027 to 2030 |
+| `hospital-fees-visitors-canada-2026.csv` | What hospitals in six cities charge a visitor to Canada for an emergency visit, a bed, intensive care and a CT scan |
 
 ## Income tax by province, 2027
 
@@ -36,6 +37,13 @@ Free data tables about income tax, RRSP and TFSA room, probate fees and B.C. tax
 
 - These are example figures. They assume that income and indexing both rise 2.2% a year.
 - The method is explained in the [B.C. tax bracket freeze guide](https://tusharkataria.com/bc-tax-bracket-freeze/).
+
+## Hospital fees for visitors to Canada, 2026
+
+- Hospital fees only, for people who don't live in Canada. Doctors and ambulances bill separately.
+- Each row links to the hospital's or health authority's own fee page, checked on December 28, 2026. Blank means the page doesn't list that fee.
+- The B.C. row comes from Interior Health, whose schedule says the province's health authorities use the same visitor rates. Vancouver General Hospital lists a higher intensive care rate.
+- To work out a longer stay, use the [hospital cost calculator for visitors](https://tusharkataria.com/hospital-costs-canada-visitors-without-insurance/).
 
 ## Using this data
 
